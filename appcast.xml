@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Elemantel</title>
+        <item>
+            <title>0.1</title>
+            <pubDate>Tue, 22 Dec 2026 13:00:12 -0600</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>The first Elemantel: OnTrack, Guide, Snap, Shelf, Clipboard and Agents in the notch. </p>
+]]></description>
+            <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel-0.1.zip" length="9522673" type="application/octet-stream" sparkle:edSignature="yasx6R/Aiz/ED3EoptaJqOInY26ik2Mu4+PSMgu1kGUsg38oL3PidYAHR/3wdRj8+jG7KZ1gqF8sew037MpmCg=="/>
+        </item>
+    </channel>
+</rss>
