@@ -3,6 +3,19 @@
     <channel>
         <title>Elemantel</title>
         <item>
+            <title>0.2</title>
+            <pubDate>Tue, 22 Dec 2026 14:37:54 -0600</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>The sections are now OnTrack, Snap, Guide, Shelf and Fleet. Guide opens with "Let me guide you" and a "How it works" screen that shows every shortcut. The better voice installs with one click, and fetches its own Python if your Mac has none. </p>
+]]></description>
+            <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel-0.2.zip" length="9564295" type="application/octet-stream" sparkle:edSignature="1rHsTp2yduS8LLYS4YnzPCKHy0rmMSHIAqxFO5dopJZVxs4liyBBjJTrtOSruvivpjiY/PAJ8OnFHayA8q1TAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel2-1.delta" sparkle:deltaFrom="1" length="930678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wbHjZ2wfSYTjAq2jXXcltukvWYbGo0eEG69Zh5HQ1OviJro1LZNJmJU4Y94gUxN/AIMzszI6zkmcAuAsQJ4oDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1</title>
             <pubDate>Tue, 22 Dec 2026 13:00:12 -0600</pubDate>
             <sparkle:version>1</sparkle:version>
