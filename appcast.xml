@@ -3,6 +3,20 @@
     <channel>
         <title>Elemantel</title>
         <item>
+            <title>0.3</title>
+            <pubDate>Tue, 22 Dec 2026 20:48:48 -0600</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>A setup guide in the notch: four short pages for the sections you want, the permissions they need, your Claude and the shortcuts worth knowing. It ticks each step as you do it, and stays in Settings as "Setup guide". An update that has been downloaded now shows as "Update to…" in Settings and installs on a click. </p>
+]]></description>
+            <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel-0.3.zip" length="9678802" type="application/octet-stream" sparkle:edSignature="0hV5SkITLuce/Bl5H7OZgHXGDl2b7sR9E5gmuSne4bxMnICe0LMpkSXzDrmiojjLFnonETATAYX1V79CHqeAAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel3-2.delta" sparkle:deltaFrom="2" length="1147754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ezsTfaE9LuzcKXtMBGtccguCva/UYREFZC3zLdn9ZJqnxr0WDbeIAxl/2OWkOrzVVZKGEr6kA0aqDu01UYMPDg=="/>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel3-1.delta" sparkle:deltaFrom="1" length="1251070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3U0krQ4H6Mr0DQj9dy6LOAxUGluYAgpOF1cTgprC4Hg2jh35GDkpz31tufi2U25V5zGuZsHK1vSGDPIXvLBXAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2</title>
             <pubDate>Tue, 22 Dec 2026 14:37:54 -0600</pubDate>
             <sparkle:version>2</sparkle:version>
