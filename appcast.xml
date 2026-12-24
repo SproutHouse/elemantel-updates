@@ -3,6 +3,21 @@
     <channel>
         <title>Elemantel</title>
         <item>
+            <title>0.4</title>
+            <pubDate>Thu, 24 Dec 2026 10:19:40 -0600</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Fleet now shows every session that is working, right after the ones that need you. Before, a busy day of finished sessions could push the working ones off the list. </p>
+]]></description>
+            <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel-0.4.zip" length="9680165" type="application/octet-stream" sparkle:edSignature="5McWpSPdb8D4fojL0OhdwwLibnpc9tknWe0QEKSF7wXBBJvzoyPTtr7BXcB1B0moxhHi5FQFYUQSMaaoJzpxDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel4-3.delta" sparkle:deltaFrom="3" length="643134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6bGNb/vfv63onAWMyhfUwnk0CVgapoBL4q/An3I8aeJJN9BnH5Pw8ST+biES/yLWx1mS1i+wOiNDAnxF+nMtDg=="/>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel4-2.delta" sparkle:deltaFrom="2" length="1173958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NtFwSXnO0+2BdehXAkV4YOWH8Sn8Eodjm2mUrSLygEb+CNHIQAIR9tv36bxYJT35O1vhB6ACO2LPQ1uI/ecrCg=="/>
+                <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel4-1.delta" sparkle:deltaFrom="1" length="1260194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VHR4MDRe4QcN6BvFRJQYvo/8YjdJAuP+zS16zjhW5cStSXymhBE+VnSxeu/6pvDqY7Fef6WfblitakfljoQSDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3</title>
             <pubDate>Tue, 22 Dec 2026 20:48:48 -0600</pubDate>
             <sparkle:version>3</sparkle:version>
@@ -28,16 +43,6 @@
             <sparkle:deltas>
                 <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel2-1.delta" sparkle:deltaFrom="1" length="930678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wbHjZ2wfSYTjAq2jXXcltukvWYbGo0eEG69Zh5HQ1OviJro1LZNJmJU4Y94gUxN/AIMzszI6zkmcAuAsQJ4oDQ=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1</title>
-            <pubDate>Tue, 22 Dec 2026 13:00:12 -0600</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p>The first Elemantel: OnTrack, Guide, Snap, Shelf, Clipboard and Agents in the notch. </p>
-]]></description>
-            <enclosure url="https://sprouthouse.github.io/elemantel-updates/Elemantel-0.1.zip" length="9522673" type="application/octet-stream" sparkle:edSignature="yasx6R/Aiz/ED3EoptaJqOInY26ik2Mu4+PSMgu1kGUsg38oL3PidYAHR/3wdRj8+jG7KZ1gqF8sew037MpmCg=="/>
         </item>
     </channel>
 </rss>
